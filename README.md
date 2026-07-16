@@ -1,2 +1,2 @@
-# ilk5-privacy
-ilk 5 gizlilik metni
+# Vibe5-privacy
+Vibe 5 gizlilik metni
